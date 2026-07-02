@@ -1,0 +1,1 @@
+ALTER TABLE public.categories ALTER COLUMN show_in_menu SET DEFAULT true;
